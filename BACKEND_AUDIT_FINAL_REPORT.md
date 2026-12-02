@@ -7,7 +7,7 @@ The backend has been thoroughly audited, corrected, and verified against all req
 ### 🛡️ Security Audit
 - **Critical Fix:** Moved `approve` and `reject` endpoints to `AdminActivityController` (`PUT /admin/activities/...`).
 - **Access Control:** Restricted `/admin/**` and `/api/users/**` to `ADMIN` role only.
-- **Authentication:** All user endpoints rely on `SecurityContext` (JWT) for user identification. No `userId` in request bodies.
+- **Authentication:** All user endpoints rely on `SecurityContext` (JWT) for user identification. No `userId` in request bodies..
 
 ### 🏗️ Architecture & Clean Code
 - **Separation of Concerns:** Admin logic separated from user logic.
