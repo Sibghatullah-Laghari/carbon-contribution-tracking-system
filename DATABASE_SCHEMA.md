@@ -10,7 +10,7 @@ The backend is configured for PostgreSQL in production profile...
 
 ## 1. `users`
 
-Primary user identity and account table.
+Primary user identity and account table..
 
 ### Columns
 - `id` BIGINT identity, PK.
