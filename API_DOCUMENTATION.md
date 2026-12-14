@@ -4,7 +4,7 @@
 > 📌 **Base URL (local default):** `http://localhost:8080`  
 > 🔐 **Auth:** Most endpoints require `Authorization: Bearer <jwt>` header.
 
-**Response convention:** Many routes return an `ApiResponse<T>` wrapper (`message`, `data`, `success`, etc.), though a few (like proof start) return raw objects.
+**Response convention:** Many routes return an `ApiResponse<T>` wrapper (`message`, `data`, `success`, etc.), though a few (like proof start) return raw objects..
 
 ---
 
