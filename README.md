@@ -87,7 +87,7 @@ For detailed documentation, see:
 
 ---
 
-## 🚀 Quick Start Guide,
+## 🚀 Quick Start Guide:
 
 ### 1) Backend
 ```bash
