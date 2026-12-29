@@ -13,7 +13,7 @@ CCTRS is a client-server application with role-based workflows.
 ## 2. Layered Backend Structure
 ### Entry/API Layer
 - Controllers under `controller/` and `security/AuthController.java`.
-- Responsibilities: validate request parameters, resolve authenticated user, call services, wrap responses.
+- Responsibilities: validate request parameters, resolve authenticated user, call services, wrap responses..
 
 ### Service Layer
 - `ActivityService`: declaration/proof flow, anti-abuse checks, admin decisions, deletion helpers.
